@@ -1,0 +1,6 @@
+{
+  "name": "年末調整ナビ2026",
+  "description": "令和8年度税制改正対応。会社員の年末調整による節税効果とふるさと納税可能額をブラウザ上でリアルタイム試算できるプライバシー保護設計のPWAシミュレーター。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
